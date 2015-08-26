@@ -204,11 +204,9 @@ Pfff, that was quite a job getting putting this manual together!
 
 First I'd like to thank the following people:
 
-* '''Psychonic''' - ''For making such a damn great program and for taking up all my constant whining on steamfriends, like “Can you check it now?”, “How does it look so far?”, “Have you read it yet?”, “How about now?”, “When is the next version due?” and “I don't mean to be annoying… but can you check the manual?”''.
-* '''Bully''' - ''For being there most of the time during the day and read this manual''.
-* '''Bonzo''' - ''For giving the commands that should work under redhat/fedora and CentOS''.
+* **Psychonic** - ''For making such a damn great program''
+* **JBallou** - ''For all of his great work adding Insurgency to HLStatsX, and his huge contributions to the Insurgency Community.''
 
-Again, if there are any questions and/or comments regarding this manual, please post them on the hlxcommunity forum (or send me a forum pm there)! 
+Again, if there are any questions and/or comments regarding this manual, please post them on the [issues page](https://github.com/rcguy/insurgency-hlstatsx/issues).
 
-Cheers for reading :) 
-–Rawh
+Cheers :)
