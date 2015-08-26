@@ -203,7 +203,7 @@ If you are getting an error that is not covered in the FAQ feel free to create a
 First I'd like to thank the following people:
 
 * **Psychonic** - ''For making such a damn great program''
-* **JBallou** - ''For all of his great work adding Insurgency to HLStatsX, and his huge contributions to the Insurgency Community.''
+* **Jared Ballou** - ''For all of his great work adding Insurgency to HLX:CE, and his huge contributions to the Insurgency Community.''
 * **Rawh** - ''For creating the [original version](https://bitbucket.org/Maverick_of_UC/hlstatsx-community-edition/wiki/Install) on this install manual.''
 
 Again, if there are any questions and/or comments regarding this manual, please post them on the [issues page](https://github.com/rcguy/insurgency-hlstatsx/issues).
