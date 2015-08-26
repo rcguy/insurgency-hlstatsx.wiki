@@ -2,7 +2,7 @@
 
 I have updated the wiki to make it alot more clear on installing HLX:CE on Linux systems. Before we start please check the requirements page to make sure that HLX:CE will run on your set up.
 
-This has been tested on Ubuntu Linux, if there is a work around that is needed please post it on the issues page  [here](https://github.com/rcguy/insurgency-hlstatsx/issues). I will update the wiki to match the needed changes.
+This has been tested on Ubuntu Linux, if there is a work around that is needed please post it on the [issues page](https://github.com/rcguy/insurgency-hlstatsx/issues). I will update the wiki to match the needed changes.
 
 ## HLX:CE Set Up
 
