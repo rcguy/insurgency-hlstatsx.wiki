@@ -9,7 +9,8 @@ If you are looking for additional assistance, please use one of our support meth
 * Visit our download packages for the latest release [here](https://github.com/rcguy/insurgency-hlstatsx/archive/master.zip).
 
 ## Install Instructions
-* [Install Instuctions](https://github.com/rcguy/insurgency-hlstatsx/wiki/Install)
+* [Manual Install](https://github.com/rcguy/insurgency-hlstatsx/wiki/Install)
+* Automated Install
 
 ## User Documentation
 * [Troubleshooting](https://bitbucket.org/Maverick_of_UC/hlstatsx-community-edition/wiki/FAQ)
